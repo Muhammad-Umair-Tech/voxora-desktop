@@ -23,6 +23,7 @@
 - [Distribution](#distribution)
 - [Roadmap](#roadmap)
 - [Constraints](#constraints)
+- [Scope](#scope)
 
 ---
 
@@ -194,6 +195,20 @@ Development follows a 7-day plan: project scaffolding, offline TTS integration, 
 - Voice set is fixed and bundled; custom voice upload is not supported in v1.
 - Output video format is `.mp4`.
 - Single-user, single-instance per machine session.
+
+## Scope
+
+Voxora’s scope was to build an AI-native text-to-speech (TTS) application which allows users to synthesize audio from text and quickly integrate it into a video. It was built to handle single audio file integration in videos, not multi-track audio editing. Voxora is a speech synthesis and video integration app, not an audio workstation. It _can_ be used to handle multi-track audio editing, but it is not built primarily for that.
+
+### Primary Use Case
+
+Voxora was built primarily to add audio to project demos and presentation videos for platforms like LinkedIn. In such videos, the application is explained by the user in the start, and then a demo is provided later on. For this use case, Voxora allows the user to generate a single audio file describing the project, and then overlay this audio in the beginning of the video. The demo part, which comes after the description of the project, is shown without speech.
+
+For advanced project demos and presentations, Voxora allows the user to generate multiple audio files, save each of them, and edit the video in a video editing workstation like DaVinci Resolve or Adobe.
+
+### Example
+
+Asghar is recording a demo for an application he has made which allows the user to upload a datasheet containing historical data of houses and their prices, and then enter the size of a house to predict its price. The application uses linear regression, a supervised learning algorithm, to predict house prices. Asghar has a video in which the first 1 minute and 15 seconds explain the entire ML workflow, and then the remaining 45 seconds show a quick video demo. For this, Asghar uses Voxora to generate a single audio file and then overlay it in the video’s first 75 seconds. He chooses overlay because the last 45 seconds contain background music behind the app’s demo. Asghar then uploads the video on LinkedIn.
 
 ---
 
